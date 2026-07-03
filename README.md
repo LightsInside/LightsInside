@@ -44,21 +44,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,latex,figma" alt="Herramientas" />
 </p>
 
----
-
-## 📊 Mis estadísticas
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LightsInside&show_icons=true&count_private=true&theme=tokyonight" alt="Estadísticas de GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LightsInside&layout=compact&theme=tokyonight" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LightsInside&theme=tokyonight" alt="Racha de GitHub" />
-</p>
-
----
-
 ## 🌐 Encuéntrame en
 
 <p align="left">
